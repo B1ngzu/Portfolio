@@ -5,38 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Napaphon Charuthum | Computer Engineering Student</title>
     <meta name="description" content="Portfolio of Napaphon Charuthum (Ken), second-year Computer Engineering student at Chulalongkorn University. Embedded systems, on-device AI and web applications.">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#1f5eff">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-        <div class="wrap">
+    <header class="hero" id="home">
+        <nav class="wrap" aria-label="Main">
             <a class="site-name" href="#home">Napaphon Charuthum</a>
-            <nav aria-label="Main">
+            <span>
+                <a href="#skills">Tech stack</a>
                 <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
-            </nav>
+            </span>
+        </nav>
+        <div class="wrap hero-body">
+            <div class="hero-text">
+                <h1>Hi, I’m&nbsp;Ken.</h1>
+                <p>I’m a second-year Computer Engineering student at Chulalongkorn University. I build embedded systems, on-device AI and web apps.</p>
+                <ul class="links">
+                    <li><a href="https://github.com/B1ngzu"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a></li>
+                    <li><a href="mailto:napaphon.charuthum@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>Gmail</a></li>
+                    <li><a href="https://instagram.com/B1ngzu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg>Instagram</a></li>
+                </ul>
+            </div>
+            <img class="me" src="picture/ken.png" width="336" height="274" alt="Ken, smiling, in a white polo shirt">
         </div>
     </header>
 
     <main id="main">
-        <section class="intro wrap" id="home">
-            <div class="intro-text">
-                <h1>Napaphon Charuthum</h1>
-                <p class="role">Second-year Computer Engineering student, Chulalongkorn University</p>
-                <p class="summary">I go by Ken. I build embedded systems, on-device AI and full-stack web applications. My most recent work is the sensor node and sound-detection model for MozTrap, a mosquito trap that listens before it acts.</p>
-                <p class="intro-links">
-                    <a class="button" href="mailto:napaphon.charuthum@gmail.com">Email me</a>
-                    <a href="https://github.com/B1ngzu">GitHub profile</a>
-                </p>
+        <section class="stack-band" id="skills">
+            <div class="wrap">
+                <h2>What I build with</h2>
+                <div class="stack-groups">
+                <div>
+                    <h3>Languages</h3>
+                    <ul><li><i class="devicon-cplusplus-plain" style="color:#00599c" aria-hidden="true"></i>C++</li><li><i class="devicon-java-plain" style="color:#c95a08" aria-hidden="true"></i>Java</li><li><i class="devicon-python-plain" style="color:#3570a0" aria-hidden="true"></i>Python</li><li><i class="devicon-javascript-plain" style="color:#a88a00" aria-hidden="true"></i>JavaScript</li><li><i class="devicon-typescript-plain" style="color:#3178c6" aria-hidden="true"></i>TypeScript</li></ul>
+                </div>
+                <div>
+                    <h3>Web</h3>
+                    <ul><li><i class="devicon-react-original" style="color:#0b8fb3" aria-hidden="true"></i>React</li><li><i class="devicon-nextjs-plain" style="color:#111" aria-hidden="true"></i>Next.js</li><li><i class="devicon-spring-original" style="color:#4f9a2c" aria-hidden="true"></i>Spring Boot</li><li><i class="devicon-express-original" style="color:#333" aria-hidden="true"></i>Express</li><li><i class="devicon-tailwindcss-original" style="color:#0b93a8" aria-hidden="true"></i>Tailwind CSS</li></ul>
+                </div>
+                <div>
+                    <h3>Embedded and AI</h3>
+                    <ul><li>ESP32</li><li>FreeRTOS</li><li>MQTT</li><li>Edge Impulse</li></ul>
+                </div>
+                <div>
+                    <h3>Data and tools</h3>
+                    <ul><li><i class="devicon-postgresql-plain" style="color:#336791" aria-hidden="true"></i>PostgreSQL</li><li><i class="devicon-mongodb-plain" style="color:#3d8f3a" aria-hidden="true"></i>MongoDB</li><li><i class="devicon-docker-plain" style="color:#1d83d4" aria-hidden="true"></i>Docker</li><li><i class="devicon-git-plain" style="color:#d8431f" aria-hidden="true"></i>Git</li></ul>
+                </div>
+                </div>
             </div>
-            <img class="portrait" src="picture/portrait.png" width="344" height="430" alt="Portrait of Napaphon Charuthum">
         </section>
 
         <section class="wrap" id="projects">
@@ -69,13 +93,14 @@
                 </div>
             </article>
 
+            <div class="grid">
             <article class="project">
                 <div>
                     <h3>Bangkok CCTV Image Analysis</h3>
                     <p class="meta">Team project, Data Science and Data Engineering course, 2026</p>
                     <p>Asks whether rain makes Bangkok traffic worse, using about 61,000 images from 100 traffic cameras. YOLO counts the vehicles, and the counts are compared with weather data.</p>
                     <p>I wrote the feature step that joins vehicle detections with weather and holiday data, and its unit tests.</p>
-                    <p class="stack">Python, pandas, YOLO, Kafka, Streamlit, Docker</p>
+                    <p class="tech">Python, pandas, YOLO, Kafka, Streamlit, Docker</p>
                     <a class="repo" href="https://github.com/Chawanwat/DSDE_Finalproject">Bangkok CCTV on GitHub</a>
                 </div>
                 <img src="picture/bangkok_traffic.png" width="1920" height="1200" loading="lazy" alt="Line chart from the project: mean vehicles per image rises from about 5 at 06:00 to about 12 at 17:00, then falls after dusk">
@@ -86,7 +111,7 @@
                     <h3>Journey</h3>
                     <p class="meta">Personal project, 2026</p>
                     <p>A full-stack learning tracker for logging daily study and reviewing progress on a dashboard. Goals and milestones work in the backend and are still being connected to the interface.</p>
-                    <p class="stack">React, Spring Boot, Java, PostgreSQL, Docker</p>
+                    <p class="tech">React, Spring Boot, Java, PostgreSQL, Docker</p>
                     <a class="repo" href="https://github.com/B1ngzu/journey">Journey on GitHub</a>
                 </div>
                 <img src="picture/journey.png" width="2531" height="1108" loading="lazy" alt="Journey dashboard with a day streak, study statistics and a skills breakdown">
@@ -97,7 +122,7 @@
                     <h3>Idea Cloud</h3>
                     <p class="meta">Course project, Introduction to Computer Engineering, 2025</p>
                     <p>A single-page application for generating, sharing and exploring project ideas. A language model drafts each idea, sorts it into a category and expands it on request.</p>
-                    <p class="stack">JavaScript, Express, MongoDB, Gemini API</p>
+                    <p class="tech">JavaScript, Express, MongoDB, Gemini API</p>
                     <a class="repo" href="https://github.com/B1ngzu/Idea-cloud">Idea Cloud on GitHub</a>
                 </div>
                 <img src="picture/idea_cloud.png" width="2058" height="1156" loading="lazy" alt="Idea Cloud page with an idea prompt, tag search and a repository of generated ideas">
@@ -108,54 +133,44 @@
                     <h3>Dessert AI Generator</h3>
                     <p class="meta">Personal project, 2025</p>
                     <p>Generates dessert recipes from a menu name or a mood, rescales ingredients by serving and flags common allergens. Requests that are not desserts are turned away.</p>
-                    <p class="stack">React, Vite, Tailwind CSS, Gemini API</p>
+                    <p class="tech">React, Vite, Tailwind CSS, Gemini API</p>
                     <a class="repo" href="https://github.com/B1ngzu/Dessert_Web">Dessert AI Generator on GitHub</a>
                 </div>
                 <img src="picture/dessert.png" width="2557" height="1391" loading="lazy" alt="Dessert AI Generator showing a search box, mood choices and a chocolate chip cookie recipe">
             </article>
+
+            </div>
 
             <h3 class="more-title">Other work</h3>
             <ul class="more">
                 <li>
                     <a href="https://github.com/B1ngzu/SW_Project_BackEnd">Co-working Space Reservation API</a>
                     <p>Team course project. A REST API with accounts, JWT sign-in and reservation management.</p>
-                    <p class="stack">Express, MongoDB</p>
+                    <p class="tech">Express, MongoDB</p>
                 </li>
                 <li>
                     <a href="https://github.com/B1ngzu/Progmeth_FinalProject">Memory Card Matching Game</a>
                     <p>Team course project. A desktop game with three difficulty levels, power-ups and a saved leaderboard.</p>
-                    <p class="stack">Java, JavaFX</p>
+                    <p class="tech">Java, JavaFX</p>
                 </li>
                 <li>
                     <a href="https://github.com/B1ngzu/Restaurant">Restaurant POS System</a>
                     <p>Personal project. Table, order and billing screens that stay in sync across staff devices.</p>
-                    <p class="stack">React, Express, Socket.io, PostgreSQL</p>
+                    <p class="tech">React, Express, Socket.io, PostgreSQL</p>
                 </li>
             </ul>
-        </section>
-
-        <section class="wrap" id="skills">
-            <h2>Skills</h2>
-            <dl class="skills">
-                <div><dt>Languages</dt><dd>C++, Java, Python, JavaScript, TypeScript</dd></div>
-                <div><dt>Embedded and AI</dt><dd>ESP32, FreeRTOS, MQTT, Edge Impulse</dd></div>
-                <div><dt>Web</dt><dd>React, Next.js, Spring Boot, Express, Tailwind CSS</dd></div>
-                <div><dt>Databases</dt><dd>PostgreSQL, MongoDB</dd></div>
-                <div><dt>Tools</dt><dd>Git, Docker, VS Code, IntelliJ IDEA</dd></div>
-                <div><dt>Spoken languages</dt><dd>Thai (native), English</dd></div>
-            </dl>
         </section>
     </main>
 
     <footer id="contact">
         <div class="wrap">
-            <h2>Contact</h2>
-            <dl class="contact">
-                <div><dt>Email</dt><dd><a href="mailto:napaphon.charuthum@gmail.com">napaphon.charuthum@gmail.com</a></dd></div>
-                <div><dt>Phone</dt><dd><a href="tel:+66934925995">093-492-5995</a></dd></div>
-                <div><dt>GitHub</dt><dd><a href="https://github.com/B1ngzu">B1ngzu</a></dd></div>
-                <div><dt>Instagram</dt><dd><a href="https://instagram.com/B1ngzu">@B1ngzu</a></dd></div>
-            </dl>
+            <h2>Say hello</h2>
+            <p>I speak Thai and English. You can also call me on <a href="tel:+66934925995">093-492-5995</a>.</p>
+            <ul class="links">
+                    <li><a href="https://github.com/B1ngzu"><i class="devicon-github-original" aria-hidden="true"></i>B1ngzu</a></li>
+                    <li><a href="mailto:napaphon.charuthum@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>napaphon.charuthum@gmail.com</a></li>
+                    <li><a href="https://instagram.com/B1ngzu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg>@B1ngzu</a></li>
+                </ul>
         </div>
     </footer>
 </body>
