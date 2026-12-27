@@ -5,6 +5,7 @@
     --navy: #0e1d3a;
     --muted: #46587c;
     --white: #ffffff;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -37,11 +38,9 @@ h3 { font-size: 1.6rem; }
 /* Hero */
 .hero { background: var(--blue); color: var(--white); overflow: hidden; }
 .hero :focus-visible, footer :focus-visible { outline-color: var(--white); }
-.hero nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; padding-block: 1.25rem; }
+.hero nav { display: flex; flex-wrap: wrap; gap: 0 2rem; padding-block: 1.25rem; font-weight: 500; }
 .hero nav a { color: var(--white); text-decoration: none; display: inline-block; padding-block: 0.6rem; }
 .hero nav a:hover { text-decoration: underline; }
-.hero nav span { display: flex; gap: 2rem; }
-.site-name { font-weight: 700; }
 
 .hero-body {
     display: grid;
@@ -50,10 +49,17 @@ h3 { font-size: 1.6rem; }
     align-items: center;
     padding-block: 1.5rem 4rem;
 }
-h1 { font-size: clamp(4rem, 1.5rem + 8.6vw, 9rem); font-weight: 800; line-height: 0.92; letter-spacing: -0.04em; }
-.hero-text p { margin-top: 1.75rem; max-width: 34rem; font-size: 1.35rem; line-height: 1.45; }
-.me { width: 100%; border-radius: 16px; animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
-@keyframes rise { from { transform: translateY(3rem); } }
+h1 { font-size: clamp(4rem, 1.5rem + 8.6vw, 9rem); font-weight: 800; line-height: 0.92; letter-spacing: -0.04em; margin-left: -0.065em; }
+h1 span { display: block; overflow: hidden; padding: 0.06em 0 0.16em; }
+h1 b { display: block; font-weight: inherit; }
+.hero-text .full-name { margin-top: 0.25rem; font-size: clamp(1.7rem, 1.2rem + 1.9vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
+.hero-text p { margin-top: 1.25rem; max-width: 34rem; font-size: 1.35rem; line-height: 1.45; }
+.me { width: 100%; border-radius: 16px; }
+
+/* "mosquito trap": the underline buzzes like a wingbeat, then goes flat when it is caught */
+.buzz { position: relative; display: inline-block; color: inherit; font-weight: 600; text-decoration: none; }
+.buzz svg { position: absolute; left: 0; bottom: -0.3em; width: 100%; height: 0.5em; overflow: hidden; }
+.buzz path { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; transform-origin: 0 6px; transform: scaleY(0.02); }
 
 .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .links a {
@@ -89,16 +95,19 @@ h1 { font-size: clamp(4rem, 1.5rem + 8.6vw, 9rem); font-weight: 800; line-height
     display: flex;
     flex-direction: column;
     height: 100%;
-    overflow: hidden;
+    overflow: clip;
     color: var(--navy);
     text-decoration: none;
     border: 1px solid #b9d3fb;
     border-radius: 16px;
-    transition: border-color 0.2s, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: border-color 0.2s;
 }
-.card:hover { border-color: var(--blue); transform: translateY(-4px); }
+.card:hover { border-color: var(--blue); }
+#moztrap { scroll-margin-top: 1.5rem; }
 .card:focus-visible { border-radius: 16px; }
-.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; border-bottom: 1px solid #b9d3fb; }
+.shot { display: block; overflow: clip; border-bottom: 1px solid #b9d3fb; }
+.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; transition: scale 0.5s var(--ease); }
+.card:hover img { scale: 1.04; }
 .card div { display: flex; flex-direction: column; flex: 1; padding: 1.5rem 1.75rem 1.75rem; }
 .meta { margin: 0.4rem 0 0.9rem; color: var(--muted); }
 .tech { margin-top: 0.75rem; font-weight: 500; color: var(--muted); }
@@ -118,7 +127,7 @@ footer p a { color: var(--white); }
 }
 
 @media (max-width: 640px) {
-    .hero nav span { gap: 1.1rem; font-size: 1.05rem; white-space: nowrap; }
+    .hero nav { gap: 0 1.5rem; }
     .hero-text p { font-size: 1.2rem; }
     .cards { grid-template-columns: minmax(0, 1fr); }
     .stack-groups { gap: 2rem 1rem; }
@@ -127,8 +136,36 @@ footer p a { color: var(--white); }
     .links a { padding: 0.75rem 1.1rem; }
 }
 
+/* Motion: one opening sequence, then card images settle as they scroll in */
+@media (prefers-reduced-motion: no-preference) {
+    h1 b { animation: greet 0.8s var(--ease) both; }
+    .full-name { animation: name-in 0.7s 0.25s var(--ease) both; }
+    .me { animation: uncover 0.9s 0.1s var(--ease) both; }
+    .buzz path { animation: buzz 2.4s 0.7s linear both; }
+    .buzz:hover path, .buzz:focus-visible path { animation: buzz-again 1.2s linear; }
+
+    @supports (animation-timeline: view()) {
+        .shot img { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+    }
+}
+@keyframes greet { from { transform: translateY(105%); } }
+@keyframes name-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 -10% 0); } }
+@keyframes uncover { from { clip-path: inset(100% 0 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
+@keyframes settle { from { transform: scale(1.15); } to { transform: scale(1); } }
+@keyframes buzz {
+    0% { transform: translateX(-40px) scaleY(0.02); }
+    20% { transform: translateX(-24px) scaleY(1); }
+    70% { transform: translateX(16px) scaleY(1); }
+    100% { transform: translateX(40px) scaleY(0.02); }
+}
+@keyframes buzz-again {
+    0%, 100% { transform: translateX(0) scaleY(0.02); }
+    25% { transform: translateX(10px) scaleY(1); }
+    65% { transform: translateX(30px) scaleY(1); }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .me { animation: none; }
-    .card { transition: none; }
+    .card img { transition: none; }
+    .card:hover img { scale: none; }
 }

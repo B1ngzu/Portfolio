@@ -17,17 +17,15 @@
 
     <header class="hero" id="home">
         <nav class="wrap" aria-label="Main">
-            <a class="site-name" href="#home">Napaphon Charuthum</a>
-            <span>
-                <a href="#skills">Tech stack</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </span>
+            <a href="#skills">Tech stack</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </nav>
         <div class="wrap hero-body">
             <div class="hero-text">
-                <h1>Hi, I’m&nbsp;Ken.</h1>
-                <p>I’m a second-year Computer Engineering student at Chulalongkorn University. I build web apps, data projects and the occasional mosquito trap.</p>
+                <h1><span><b>Hi, I’m&nbsp;Ken.</b></span></h1>
+                <p class="full-name">Napaphon Charuthum</p>
+                <p>I’m a second-year Computer Engineering student at Chulalongkorn University. I build web apps, data projects and the occasional <a class="buzz" href="#moztrap">mosquito trap<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 6 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0 q5 -10 10 0 t10 0"/></svg></a>.</p>
                 <ul class="links">
                     <li><a href="https://github.com/B1ngzu"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a></li>
                     <li><a href="mailto:napaphon.charuthum@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>Gmail</a></li>
@@ -62,8 +60,8 @@
         <section class="wrap" id="projects">
             <h2>Projects</h2>
             <ul class="cards">
-                <li><a class="card" href="https://github.com/B1ngzu/Embeded_Final_Project">
-                    <img src="picture/moztrap.jpg" width="1440" height="900" alt="3D model of the MozTrap device on its tripod, with the circuit board on its side">
+                <li id="moztrap"><a class="card" href="https://github.com/B1ngzu/Embeded_Final_Project">
+                    <span class="shot"><img src="picture/moztrap.jpg" width="1440" height="900" alt="3D model of the MozTrap device on its tripod, with the circuit board on its side"></span>
                     <div>
                         <h3>MozTrap</h3>
                         <p class="meta">Team project, Embedded Systems course, 2026</p>
@@ -73,7 +71,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/Chawanwat/DSDE_Finalproject">
-                    <img src="picture/bangkok_traffic.png" width="1920" height="1200" alt="Line chart of mean vehicles per image across the day">
+                    <span class="shot"><img src="picture/bangkok_traffic.png" width="1920" height="1200" alt="Line chart of mean vehicles per image across the day"></span>
                     <div>
                         <h3>Bangkok CCTV Image Analysis</h3>
                         <p class="meta">Team project, Data Science and Data Engineering course, 2026</p>
@@ -83,7 +81,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/journey">
-                    <img src="picture/journey.png" width="2531" height="1108" loading="lazy" alt="Journey dashboard with a day streak and study statistics">
+                    <span class="shot"><img src="picture/journey_card.png" width="1350" height="844" loading="lazy" alt="Journey dashboard with a day streak and study statistics"></span>
                     <div>
                         <h3>Journey</h3>
                         <p class="meta">Personal project, 2026</p>
@@ -93,7 +91,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/Idea-cloud">
-                    <img src="picture/idea_cloud.png" width="2058" height="1156" loading="lazy" alt="Idea Cloud page with an idea prompt and a repository of generated ideas">
+                    <span class="shot"><img src="picture/idea_cloud.png" width="2058" height="1156" loading="lazy" alt="Idea Cloud page with an idea prompt and a repository of generated ideas"></span>
                     <div>
                         <h3>Idea Cloud</h3>
                         <p class="meta">Team project, Introduction to Computer Engineering, 2025</p>
@@ -103,7 +101,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/Dessert_Web">
-                    <img src="picture/dessert.png" width="2557" height="1391" loading="lazy" alt="Dessert AI Generator with a search box, mood choices and a cookie recipe">
+                    <span class="shot"><img src="picture/dessert_card.png" width="960" height="600" loading="lazy" alt="Dessert AI Generator with a search box, allergy filters and mood choices"></span>
                     <div>
                         <h3>Dessert AI Generator</h3>
                         <p class="meta">Personal project, 2025</p>
@@ -113,7 +111,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/Restaurant">
-                    <img src="picture/restaurant.jpg" width="1000" height="625" loading="lazy" alt="Restaurant POS table screen showing available and occupied tables">
+                    <span class="shot"><img src="picture/restaurant.jpg" width="1000" height="625" loading="lazy" alt="Restaurant POS table screen showing available and occupied tables"></span>
                     <div>
                         <h3>Restaurant POS System</h3>
                         <p class="meta">Personal project, 2026</p>
@@ -123,7 +121,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/Progmeth_FinalProject">
-                    <img src="picture/memory_game.png" width="1800" height="1125" loading="lazy" alt="Memory game board with two matched pairs of animal cards">
+                    <span class="shot"><img src="picture/memory_game.png" width="1800" height="1125" loading="lazy" alt="Memory game board with two matched pairs of animal cards"></span>
                     <div>
                         <h3>Memory Card Matching Game</h3>
                         <p class="meta">Team course project, 2026</p>
@@ -133,7 +131,7 @@
                     </div>
                 </a></li>
                 <li><a class="card" href="https://github.com/B1ngzu/SW_Project_BackEnd">
-                    <img src="picture/cowork_api.png" width="1200" height="750" loading="lazy" alt="List of the main API endpoints for sign-in, co-working spaces and reservations">
+                    <span class="shot"><img src="picture/cowork_api.png" width="1200" height="750" loading="lazy" alt="List of the main API endpoints for sign-in, co-working spaces and reservations"></span>
                     <div>
                         <h3>Co-working Space Reservation API</h3>
                         <p class="meta">Team course project, 2026</p>
