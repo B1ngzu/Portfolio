@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Napaphon Charuthum | Computer Engineering Student</title>
-    <meta name="description" content="Portfolio of Napaphon Charuthum (Ken), second-year Computer Engineering student at Chulalongkorn University. Embedded systems, on-device AI and web applications.">
+    <meta name="description" content="Portfolio of Napaphon Charuthum (Ken), second-year Computer Engineering student at Chulalongkorn University. Projects and tech stack.">
     <meta name="theme-color" content="#1f5eff">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,14 +27,14 @@
         <div class="wrap hero-body">
             <div class="hero-text">
                 <h1>Hi, I’m&nbsp;Ken.</h1>
-                <p>I’m a second-year Computer Engineering student at Chulalongkorn University. I build embedded systems, on-device AI and web apps.</p>
+                <p>I’m a second-year Computer Engineering student at Chulalongkorn University. I build web apps, data projects and the occasional mosquito trap.</p>
                 <ul class="links">
                     <li><a href="https://github.com/B1ngzu"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a></li>
                     <li><a href="mailto:napaphon.charuthum@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>Gmail</a></li>
                     <li><a href="https://instagram.com/B1ngzu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg>Instagram</a></li>
                 </ul>
             </div>
-            <img class="me" src="picture/ken.png" width="336" height="274" alt="Ken, smiling, in a white polo shirt">
+            <img class="me" src="picture/profile.png" width="590" height="590" alt="Ken, smiling, at an outdoor restaurant table in a white polo shirt">
         </div>
     </header>
 
@@ -52,10 +52,6 @@
                     <ul><li><i class="devicon-react-original" style="color:#0b8fb3" aria-hidden="true"></i>React</li><li><i class="devicon-nextjs-plain" style="color:#111" aria-hidden="true"></i>Next.js</li><li><i class="devicon-spring-original" style="color:#4f9a2c" aria-hidden="true"></i>Spring Boot</li><li><i class="devicon-express-original" style="color:#333" aria-hidden="true"></i>Express</li><li><i class="devicon-tailwindcss-original" style="color:#0b93a8" aria-hidden="true"></i>Tailwind CSS</li></ul>
                 </div>
                 <div>
-                    <h3>Embedded and AI</h3>
-                    <ul><li>ESP32</li><li>FreeRTOS</li><li>MQTT</li><li>Edge Impulse</li></ul>
-                </div>
-                <div>
                     <h3>Data and tools</h3>
                     <ul><li><i class="devicon-postgresql-plain" style="color:#336791" aria-hidden="true"></i>PostgreSQL</li><li><i class="devicon-mongodb-plain" style="color:#3d8f3a" aria-hidden="true"></i>MongoDB</li><li><i class="devicon-docker-plain" style="color:#1d83d4" aria-hidden="true"></i>Docker</li><li><i class="devicon-git-plain" style="color:#d8431f" aria-hidden="true"></i>Git</li></ul>
                 </div>
@@ -65,99 +61,87 @@
 
         <section class="wrap" id="projects">
             <h2>Projects</h2>
-
-            <article class="lead">
-                <figure>
-                    <img src="picture/moztrap.jpg" width="1440" height="1800" alt="3D model of the MozTrap device: a clear tube on a tripod with a fan, a mesh catch bag and a circuit board mounted on its side">
-                    <figcaption>3D model of the assembled trap and its sensor node.</figcaption>
-                </figure>
-                <div class="lead-text">
-                    <h3>MozTrap</h3>
-                    <p class="meta">Team project, Embedded Systems course, 2026</p>
-                    <p>A chemical-free mosquito trap. A microphone listens for wingbeats, a neural network on the ESP32-S3 separates mosquitoes from background noise, and the fan runs at full speed only after a detection. Readings travel through a gateway to a live web dashboard.</p>
-                    <dl class="facts">
-                        <div>
-                            <dt>My role</dt>
-                            <dd>Sensor node and on-device AI: circuit wiring, FreeRTOS firmware, model training and the control loop for the flap, fan and heater.</dd>
-                        </div>
-                        <div>
-                            <dt>Bench result</dt>
-                            <dd>Detected recorded mosquito sound in 20 of 20 trials at 5&nbsp;cm and 18 of 20 at 10&nbsp;cm, with 94&nbsp;ms per inference on the board. Trials with live mosquitoes have not been run yet.</dd>
-                        </div>
-                        <div>
-                            <dt>Built with</dt>
-                            <dd>C++, ESP32-S3, FreeRTOS, Edge Impulse, ESP&#8209;NOW, MQTT, Supabase</dd>
-                        </div>
-                    </dl>
-                    <a class="repo" href="https://github.com/B1ngzu/Embeded_Final_Project">MozTrap on GitHub</a>
-                </div>
-            </article>
-
-            <div class="grid">
-            <article class="project">
-                <div>
-                    <h3>Bangkok CCTV Image Analysis</h3>
-                    <p class="meta">Team project, Data Science and Data Engineering course, 2026</p>
-                    <p>Asks whether rain makes Bangkok traffic worse, using about 61,000 images from 100 traffic cameras. YOLO counts the vehicles, and the counts are compared with weather data.</p>
-                    <p>I wrote the feature step that joins vehicle detections with weather and holiday data, and its unit tests.</p>
-                    <p class="tech">Python, pandas, YOLO, Kafka, Streamlit, Docker</p>
-                    <a class="repo" href="https://github.com/Chawanwat/DSDE_Finalproject">Bangkok CCTV on GitHub</a>
-                </div>
-                <img src="picture/bangkok_traffic.png" width="1920" height="1200" loading="lazy" alt="Line chart from the project: mean vehicles per image rises from about 5 at 06:00 to about 12 at 17:00, then falls after dusk">
-            </article>
-
-            <article class="project">
-                <div>
-                    <h3>Journey</h3>
-                    <p class="meta">Personal project, 2026</p>
-                    <p>A full-stack learning tracker for logging daily study and reviewing progress on a dashboard. Goals and milestones work in the backend and are still being connected to the interface.</p>
-                    <p class="tech">React, Spring Boot, Java, PostgreSQL, Docker</p>
-                    <a class="repo" href="https://github.com/B1ngzu/journey">Journey on GitHub</a>
-                </div>
-                <img src="picture/journey.png" width="2531" height="1108" loading="lazy" alt="Journey dashboard with a day streak, study statistics and a skills breakdown">
-            </article>
-
-            <article class="project">
-                <div>
-                    <h3>Idea Cloud</h3>
-                    <p class="meta">Course project, Introduction to Computer Engineering, 2025</p>
-                    <p>A single-page application for generating, sharing and exploring project ideas. A language model drafts each idea, sorts it into a category and expands it on request.</p>
-                    <p class="tech">JavaScript, Express, MongoDB, Gemini API</p>
-                    <a class="repo" href="https://github.com/B1ngzu/Idea-cloud">Idea Cloud on GitHub</a>
-                </div>
-                <img src="picture/idea_cloud.png" width="2058" height="1156" loading="lazy" alt="Idea Cloud page with an idea prompt, tag search and a repository of generated ideas">
-            </article>
-
-            <article class="project">
-                <div>
-                    <h3>Dessert AI Generator</h3>
-                    <p class="meta">Personal project, 2025</p>
-                    <p>Generates dessert recipes from a menu name or a mood, rescales ingredients by serving and flags common allergens. Requests that are not desserts are turned away.</p>
-                    <p class="tech">React, Vite, Tailwind CSS, Gemini API</p>
-                    <a class="repo" href="https://github.com/B1ngzu/Dessert_Web">Dessert AI Generator on GitHub</a>
-                </div>
-                <img src="picture/dessert.png" width="2557" height="1391" loading="lazy" alt="Dessert AI Generator showing a search box, mood choices and a chocolate chip cookie recipe">
-            </article>
-
-            </div>
-
-            <h3 class="more-title">Other work</h3>
-            <ul class="more">
-                <li>
-                    <a href="https://github.com/B1ngzu/SW_Project_BackEnd">Co-working Space Reservation API</a>
-                    <p>Team course project. A REST API with accounts, JWT sign-in and reservation management.</p>
-                    <p class="tech">Express, MongoDB</p>
-                </li>
-                <li>
-                    <a href="https://github.com/B1ngzu/Progmeth_FinalProject">Memory Card Matching Game</a>
-                    <p>Team course project. A desktop game with three difficulty levels, power-ups and a saved leaderboard.</p>
-                    <p class="tech">Java, JavaFX</p>
-                </li>
-                <li>
-                    <a href="https://github.com/B1ngzu/Restaurant">Restaurant POS System</a>
-                    <p>Personal project. Table, order and billing screens that stay in sync across staff devices.</p>
-                    <p class="tech">React, Express, Socket.io, PostgreSQL</p>
-                </li>
+            <ul class="cards">
+                <li><a class="card" href="https://github.com/B1ngzu/Embeded_Final_Project">
+                    <img src="picture/moztrap.jpg" width="1440" height="900" alt="3D model of the MozTrap device on its tripod, with the circuit board on its side">
+                    <div>
+                        <h3>MozTrap</h3>
+                        <p class="meta">Team project, Embedded Systems course, 2026</p>
+                        <p>A mosquito trap that listens for wingbeats and turns on its fan only when it hears a mosquito. I built the sensor node and trained the sound model.</p>
+                        <p class="tech">C++, ESP32-S3, FreeRTOS, Edge Impulse, MQTT</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/Chawanwat/DSDE_Finalproject">
+                    <img src="picture/bangkok_traffic.png" width="1920" height="1200" alt="Line chart of mean vehicles per image across the day">
+                    <div>
+                        <h3>Bangkok CCTV Image Analysis</h3>
+                        <p class="meta">Team project, Data Science and Data Engineering course, 2026</p>
+                        <p>Asks whether rain makes Bangkok traffic worse, using about 61,000 images from 100 cameras. I wrote the step that joins vehicle counts with weather and holidays.</p>
+                        <p class="tech">Python, pandas, YOLO, Streamlit, Docker</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/journey">
+                    <img src="picture/journey.png" width="2531" height="1108" loading="lazy" alt="Journey dashboard with a day streak and study statistics">
+                    <div>
+                        <h3>Journey</h3>
+                        <p class="meta">Personal project, 2026</p>
+                        <p>A learning tracker for logging daily study and reviewing progress on a dashboard.</p>
+                        <p class="tech">React, Spring Boot, PostgreSQL, Docker</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/Idea-cloud">
+                    <img src="picture/idea_cloud.png" width="2058" height="1156" loading="lazy" alt="Idea Cloud page with an idea prompt and a repository of generated ideas">
+                    <div>
+                        <h3>Idea Cloud</h3>
+                        <p class="meta">Team project, Introduction to Computer Engineering, 2025</p>
+                        <p>Generates project ideas with AI, sorts them into categories and expands the ones you like.</p>
+                        <p class="tech">JavaScript, Express, MongoDB, Gemini API</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/Dessert_Web">
+                    <img src="picture/dessert.png" width="2557" height="1391" loading="lazy" alt="Dessert AI Generator with a search box, mood choices and a cookie recipe">
+                    <div>
+                        <h3>Dessert AI Generator</h3>
+                        <p class="meta">Personal project, 2025</p>
+                        <p>Creates dessert recipes from a menu name or a mood, scales the portions and flags common allergens.</p>
+                        <p class="tech">React, Vite, Tailwind CSS, Gemini API</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/Restaurant">
+                    <img src="picture/restaurant.jpg" width="1000" height="625" loading="lazy" alt="Restaurant POS table screen showing available and occupied tables">
+                    <div>
+                        <h3>Restaurant POS System</h3>
+                        <p class="meta">Personal project, 2026</p>
+                        <p>Table, order and billing screens that stay in sync across staff devices.</p>
+                        <p class="tech">React, Express, Socket.io, PostgreSQL</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/Progmeth_FinalProject">
+                    <img src="picture/memory_game.png" width="1800" height="1125" loading="lazy" alt="Memory game board with two matched pairs of animal cards">
+                    <div>
+                        <h3>Memory Card Matching Game</h3>
+                        <p class="meta">Team course project, 2026</p>
+                        <p>A desktop card game with three difficulty levels, power-ups and a saved leaderboard.</p>
+                        <p class="tech">Java, JavaFX</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
+                <li><a class="card" href="https://github.com/B1ngzu/SW_Project_BackEnd">
+                    <img src="picture/cowork_api.png" width="1200" height="750" loading="lazy" alt="List of the main API endpoints for sign-in, co-working spaces and reservations">
+                    <div>
+                        <h3>Co-working Space Reservation API</h3>
+                        <p class="meta">Team course project, 2026</p>
+                        <p>A REST API for booking co-working spaces, with accounts, JWT sign-in and admin roles.</p>
+                        <p class="tech">Express, MongoDB</p>
+                        <p class="go"><i class="devicon-github-original" aria-hidden="true"></i>View on GitHub</p>
+                    </div>
+                </a></li>
             </ul>
         </section>
     </main>
