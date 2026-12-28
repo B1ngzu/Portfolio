@@ -102,14 +102,16 @@ h1 b { display: block; font-weight: inherit; }
     border-radius: 16px;
     transition: border-color 0.2s;
 }
-.card:hover { border-color: var(--blue); }
+a.card:hover { border-color: var(--blue); }
 #moztrap { scroll-margin-top: 1.5rem; }
 .card:focus-visible { border-radius: 16px; }
 .shot { display: block; overflow: clip; border-bottom: 1px solid #b9d3fb; }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; transition: scale 0.5s var(--ease); }
-.card:hover img { scale: 1.04; }
+a.card:hover img { scale: 1.04; }
 .card div { display: flex; flex-direction: column; flex: 1; padding: 1.5rem 1.75rem 1.75rem; }
 .meta { margin: 0.4rem 0 0.9rem; color: var(--muted); }
+.role { margin-top: 0.75rem; }
+.role b { font-weight: 600; }
 .tech { margin-top: 0.75rem; font-weight: 500; color: var(--muted); }
 .go { display: flex; align-items: center; gap: 0.6rem; margin-top: auto; padding-top: 1.25rem; font-weight: 600; color: var(--blue-dark); }
 .go i { font-size: 1.5rem; }
@@ -167,5 +169,5 @@ footer p a { color: var(--white); }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .card img { transition: none; }
-    .card:hover img { scale: none; }
+    a.card:hover img { scale: none; }
 }
